@@ -63,5 +63,5 @@ Repository ini tidak hanya berisi hasil akhir, tetapi juga proses belajar saya. 
 
 ## 👤 Author
 
-Nama: [Nama Kamu]
+Nama: adhamajid
 Sebagai seorang data science learner yang terus mengembangkan kemampuan dalam analisis data dan machine learning.
